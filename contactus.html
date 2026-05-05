@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" href="./assets/img/favicon.png" type="image/png" sizes="16x16">
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Freight Logistics - Contact Us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p" crossorigin="anonymous"/>
+  <link rel="stylesheet" href="./assets/css/uicons-regular-rounded.css">
+  <link rel="stylesheet" href="./assets/css/uicons-regular-straight.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="sideLogo d-none d-md-block">
+  <img src="./assets/img/logo1.png" style="width: 580px;" alt="">
+</div>
+
+<section>
+  <div class="container-fluid p-0">
+    <div class="row headerTop">
+      <div class="offset-md-4 col-md-8 d-flex justify-content-around justify-content-sm-end pe-5">
+        <div class="p-2 pe-3 ps-3 Border">
+          <i class="fas fa-phone-alt"></i>
+          <a class="phoneNo d-none d-sm-inline-block" href="tel:9375025043">937 502-5043</a>
+          <a class="phoneNo d-sm-inline-block d-sm-none" href="tel:9375025043">Call</a>
+        </div>
+        <div class="p-2 pe-3 ps-3 Border">
+          <i class="fas fa-phone-alt"></i>
+          <a class="phoneNo d-none d-sm-inline-block" href="tel:9373819380">(937) 381-9380</a>
+          <a class="phoneNo d-sm-inline-block d-sm-none" href="tel:9373819380">Call</a>
+        </div>
+        <div class="p-2 ps-3 pe-3 Border1">
+          <i class="fas fa-envelope"></i>
+          <a class="email d-none d-sm-inline-block" href="mailto:team@quickfreight.site">team@quickfreight.site</a>
+          <a class="email d-sm-inline-block d-sm-none" href="mailto:team@quickfreight.site">Email</a>
+        </div>
+      </div>
+    </div>
+    <nav class="navbar navbar-expand-md d-flex navbar-light customnav p-2">
+      <div class="logodiv d-md-none">
+        <a href="index.html"><img src="assets/img/Logo.jpeg" alt=""></a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span><i style="color:#B72221" class="fa fa-bars"></i></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end customNavBar pt-md-3 pb-md-3" id="navbarNav">
+        <ul class="navbar-nav ml-auto text-center">
+          <li class="nav-item"><a class="nav-link index" href="index.html">HOME</a></li>
+          <li class="nav-item"><a class="nav-link contactus active" href="contactus.html">CONTACT US</a></li>
+          <li class="nav-item"><a class="nav-link services" href="services.html">SERVICES</a></li>
+          <li class="nav-item"><a class="nav-link aboutus" href="aboutus.html">ABOUT US</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</section>
+
+<div class="container-fluid p-0">
+  <div style="width: 100%; min-height: 100vh;">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="TopImage"></div>
+      </div>
+    </div>
+
+    <div class="container pb-5 pt-5" id="Contactus">
+      <div class="row">
+        <div class="col-md-6 p-md-3">
+          <h1>REQUEST QUOTE</h1>
+
+          <!-- Success message (hidden by default) -->
+          <div id="successMsg" class="alert alert-success mt-3" style="display:none;">
+            <strong>&#10003;</strong> Thank you! Your quote request has been sent. We will contact you shortly.
+          </div>
+          <div id="errorMsg" class="alert alert-danger mt-3" style="display:none;">
+            <strong>&#10007;</strong> Sorry, something went wrong. Please try again or call us at (937) 502-5043.
+          </div>
+
+          <form id="quoteForm" action="https://api.web3forms.com/submit" method="POST">
+
+            <!-- Web3Forms Access Key - GET YOURS FREE AT web3forms.com -->
+            <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_KEY_HERE">
+            <input type="hidden" name="subject" value="New Quote Request - Quick Freight Logistics">
+            <input type="hidden" name="from_name" value="Quick Freight Website">
+            <input type="hidden" name="redirect" value="https://quickfreight.site/thankyou.html">
+            <input type="checkbox" name="botcheck" style="display:none;">
+
+            <div class="row">
+              <div class="col-md-12 mt-4">
+                <div class="MainField">
+                  <i class="fas fa-user"></i>
+                  <input required type="text" class="myField form-control" name="Full Name" placeholder="Full Name">
+                </div>
+              </div>
+              <div class="col-md-12 mt-4">
+                <div class="MainField">
+                  <i class="fas fa-phone"></i>
+                  <input required type="tel" class="myField form-control" name="Phone" placeholder="Phone No">
+                </div>
+              </div>
+              <div class="col-md-12 mt-4">
+                <div class="MainField">
+                  <i class="fas fa-envelope"></i>
+                  <input required type="email" name="email" class="myField form-control" placeholder="Email">
+                </div>
+              </div>
+              <div class="col-md-12 mt-4">
+                <div class="MainField">
+                  <i class="fas fa-building"></i>
+                  <input required type="text" class="myField form-control" placeholder="Company" name="Company">
+                </div>
+              </div>
+              <div class="col-md-12 mt-4">
+                <div class="MainField">
+                  <i class="fas fa-shopping-cart"></i>
+                  <input required type="text" class="myField form-control" placeholder="Product/Commodity" name="Product">
+                </div>
+              </div>
+              <div class="col-md-12 mt-4">
+                <div class="MainField">
+                  <i class="fas fa-thumbtack"></i>
+                  <input required type="text" class="myField form-control" placeholder="Pickup location and Date" name="Pickup Location">
+                </div>
+              </div>
+              <div class="col-md-12 mt-4">
+                <div class="MainField">
+                  <i class="fas fa-thumbtack"></i>
+                  <input required type="text" class="myField form-control" placeholder="Drop off location and date" name="Dropoff Location">
+                </div>
+              </div>
+
+              <div class="col-md-12 mt-4">
+                <h5 class="primary ps-2">Type Of Shipment:</h5>
+                <div class="row d-flex ps-3">
+                  <div class="col-md-6 ps-2">
+                    <div class="form-check">
+                      <input name="Shipment Type" class="form-check-input" id="truck" type="checkbox" value="Truck Load Shipment">
+                      <label class="form-check-label" for="truck">Truck Load Shipment</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="Reefer Goods" id="reefer" name="Shipment Type">
+                      <label class="form-check-label" for="reefer">Reefer Goods</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="LTL Shipment" id="ltl" name="Shipment Type">
+                      <label class="form-check-label" for="ltl">LTL Shipment</label>
+                    </div>
+                  </div>
+                  <div class="col-md-6 ps-2">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="High Cube" id="highCube" name="Shipment Type">
+                      <label class="form-check-label" for="highCube">High Cube</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="Dry Goods" id="dry" name="Shipment Type">
+                      <label class="form-check-label" for="dry">Dry Goods</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" value="Store Delivery" id="store" name="Shipment Type">
+                      <label class="form-check-label" for="store">Store Delivery</label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-12 mt-4">
+                <textarea class="myTextArea form-control" rows="3" placeholder="Inquiry Details" name="Inquiry Details"></textarea>
+              </div>
+              <div class="col-md-12 mt-4">
+                <button class="submitbtn" type="submit" id="submitBtn">SUBMIT</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <div class="col-md-6 p-md-3 pt-3 pt-md-0">
+          <h1>GET IN TOUCH WITH US</h1>
+          <p class="contanctPara mt-4">If you are looking for a trouble-free shipment with a reliable shipping company, please contact Quick Freight Logistics LLC.</p>
+          <p class="contanctPara mb-0"><strong>Quick Freight Logistics LLC</strong><br>
+            <address class="contanctPara mb-0 mt-0">Centerville, Ohio</address>
+          </p>
+          <p class="contanctPara">Email:<br>
+            <a class="ancor tel primary" href="mailto:team@quickfreight.site">team@quickfreight.site</a><br>
+            <a class="ancor tel primary" href="mailto:compliance@quickfreight.site">compliance@quickfreight.site</a><br>
+            <a class="ancor tel primary" href="mailto:mike@quickfreight.site">mike@quickfreight.site</a><br>
+            <a class="ancor tel primary" href="mailto:support@quickfreight.site">support@quickfreight.site</a>
+          </p>
+          <p class="contanctPara">Telephone:
+            <a class="ancor tel primary" href="tel:9375025043">(937) 502-5043</a>
+            &nbsp;|&nbsp;
+            <a class="ancor tel primary" href="tel:9373819380">(937) 381-9380</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<div class="container-fluid p-0">
+  <div class="getQuote d-none d-md-flex">
+    <a href="contactus.html#Contactus">Get a Quote</a>
+  </div>
+  <div class="row">
+    <div class="col-md-12">
+      <div class="Quote">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-3 pt-2"><h5 class="white">Need to ship something?</h5></div>
+            <div class="col-md-3 pt-1 pt-md-0"><a href="contactus.html#Contactus" class="text-center"><button class="footerQuote">Get Quote</button></a></div>
+            <div class="col-md-3 pt-2 pt-md-0"><h5><i class="fas fa-phone-alt phoneIcon"></i><a href="tel:9375025043" class="white phoneLink">937 502-5043</a></h5></div>
+            <div class="col-md-3 pt-1 pt-md-2"><h5 class="white text-center">Call us 24/7/365</h5></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container-fluid footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 ps-md-3 pe-md-3 pt-3 pt-md-0">
+          <h4>Our Philosophy</h4>
+          <p class="justify">Be Honest. Be Productive. Get Better. When choosing your supply chain partner, principles matter.</p>
+          <p>We speak SAFETY, QUALITY</p>
+        </div>
+        <div class="col-md-5 pt-3 pt-md-0">
+          <h4>Organizations</h4>
+          <p>QuickFreight Logistics is a freight transport company in Centerville that will help customers move loads with peace of mind.</p>
+          <div class="d-flex align-items-center"><i class="footermail fas fa-envelope"></i><a href="mailto:team@quickfreight.site">team@quickfreight.site</a></div>
+        </div>
+        <div class="col-md-3 ps-md-3 pe-md-3 pt-3 pt-md-0">
+          <h4>Useful Links</h4>
+          <ul class="p-0 linklist">
+            <li><a href="contactus.html">Contact Us</a></li>
+            <li><a href="contactus.html#Contactus">Get Quote</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="index.html">Home</a></li>
+          </ul>
+          <div class="d-flex justify-content-center justify-content-md-start">
+            <a href=""><i class="fab fa-whatsapp"></i></a>
+            <a href=""><i class="fab fa-facebook-f"></i></a>
+            <a href=""><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-md-12 text-center pt-3 pt-md-0">
+          <hr style="background-color: #939393;">
+          <span>QuickFreight © 2024 All Rights Reserved</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/js/Javascript.js"></script>
+<script>
+// Handle form submission with Web3Forms
+document.getElementById('quoteForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submitBtn');
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+  const formData = new FormData(this);
+  try {
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST', body: formData
+    });
+    const data = await res.json();
+    if (data.success) {
+      document.getElementById('successMsg').style.display = 'block';
+      document.getElementById('quoteForm').style.display = 'none';
+    } else {
+      document.getElementById('errorMsg').style.display = 'block';
+      btn.textContent = 'SUBMIT';
+      btn.disabled = false;
+    }
+  } catch(err) {
+    document.getElementById('errorMsg').style.display = 'block';
+    btn.textContent = 'SUBMIT';
+    btn.disabled = false;
+  }
+});
+</script>
+</body>
+</html>
