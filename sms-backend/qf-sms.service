@@ -1,0 +1,25 @@
+[Unit]
+Description=Quick Freight signed Twilio SMS consent webhook
+After=network.target
+
+[Service]
+User=qf-sms
+Group=qf-sms
+WorkingDirectory=/opt/qf-sms
+EnvironmentFile=/etc/qf-sms.env
+StateDirectory=qf-sms
+StateDirectoryMode=0700
+UMask=0077
+ExecStart=/usr/bin/gunicorn --bind 127.0.0.1:8797 --workers 1 --threads 2 --timeout 15 --access-logfile /dev/null --error-logfile - webhook:from_environment()
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+RestrictAddressFamilies=AF_INET AF_UNIX
+MemoryMax=96M
+
+[Install]
+WantedBy=multi-user.target

@@ -2,3 +2,9 @@
 assets/svg/.DS_Store
 assets/webfonts/.DS_Store
 Thumbs.db
+
+# Private SMS runtime state
+sms-backend/.env
+sms-backend/*.env
+sms-backend/*.sqlite*
+sms-backend/__pycache__/

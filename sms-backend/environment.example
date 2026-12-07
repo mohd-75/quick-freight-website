@@ -1,0 +1,9 @@
+# Copy privately to /etc/qf-sms.env, root-owned mode 0600.
+# Never commit a populated environment file or database.
+TWILIO_ACCOUNT_SID=
+TWILIO_AUTH_TOKEN=
+PUBLIC_WEBHOOK_URL=https://sms.quickfreight.site/twilio/inbound
+CONSENT_DB=/var/lib/qf-sms/consent.sqlite
+CONSENT_POLICY_VERSION=2026-12-06-v1
+# Keep false until verification approval, routing checks and launch approval.
+LIVE_SMS_ENABLED=false
