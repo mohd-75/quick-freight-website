@@ -17,3 +17,11 @@ Domain: quickfreight.site via Cloudflare
 - contactus.html — Quote Request Form
 - services.html — Services
 - aboutus.html — About Us
+
+## Draft SMS information pages
+- /sms-terms/ — SMS program terms
+- /privacy-policy/ — website and communications privacy policy
+- /sms-updates/ — planned keyword enrollment, explicitly inactive
+- docs/sms-launch-checklist.md — required owner review and messaging activation work
+
+These static pages do not implement keyword replies or activate Twilio SMS.
